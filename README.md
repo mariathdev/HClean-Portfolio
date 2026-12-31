@@ -1,16 +1,16 @@
 <h1 align="center">HCLEAN</h1>
 <p align="center"><strong>Da escolha do equipamento ao orçamento.</strong></p>
-<p align="center"><a href="https://mariathdev.github.io/HClean-Portfolio/">Percorrer o site</a> · <a href="https://mariathdev.github.io/HClean-Portfolio/proposta.html">Simular proposta</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://hclean.waguri.dev/">Percorrer o site</a> · <a href="https://hclean.waguri.dev/proposta">Simular proposta</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Página inicial de HCLEAN](telas/1.webp)](https://mariathdev.github.io/HClean-Portfolio/)
+[![Página inicial de HCLEAN](telas/1.webp)](https://hclean.waguri.dev/)
 
 Criei o site para ajudar equipes de compras a encontrar equipamentos de proteção ambiental. O pedido de cotação acompanha a escolha do produto ao longo do catálogo.
 
 ## Da cotação ao PDF
 
-[Abra o simulador](https://mariathdev.github.io/HClean-Portfolio/proposta.html) e altere as quantidades ou a entrega. Inclua um item sob medida para ver o que acontece quando falta um preço. O total fica pendente até que a equipe faça a cotação.
+[Abra o simulador](https://hclean.waguri.dev/proposta) e altere as quantidades ou a entrega. Inclua um item sob medida para ver o que acontece quando falta um preço. O total fica pendente até que a equipe faça a cotação.
 
-[![Simulador com produtos fictícios](telas/proposta.png)](https://mariathdev.github.io/HClean-Portfolio/proposta.html)
+[![Simulador com produtos fictícios](telas/proposta.png)](https://hclean.waguri.dev/proposta)
 
 O [cálculo](proposta.js) usa centavos inteiros. O botão de impressão abre o diálogo do navegador para salvar o documento em PDF. Produtos, valores e condições são fictícios. O simulador roda no navegador, sem dados de clientes ou acesso ao sistema comercial.
 
@@ -30,7 +30,7 @@ O [cálculo](proposta.js) usa centavos inteiros. O botão de impressão abre o d
 
 ## Como explorar
 
-Abra o [tour](https://mariathdev.github.io/HClean-Portfolio/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+Abra o [tour](https://hclean.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
 
 Esta edição de portfólio contém o simulador, o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
 
