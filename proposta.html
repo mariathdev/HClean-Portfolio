@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>HCLEAN · Proposta fictícia</title
+  ><link rel="stylesheet" href="proposta.css" />
+  <script defer src="proposta.js"></script>
+  <body>
+    <header>
+      <a href="./">← Voltar ao catálogo</a><span>Matheus Mariath</span>
+    </header>
+    <main>
+      <small>HCLEAN &nbsp; / &nbsp; Demonstração</small>
+      <h1>Proposta comercial</h1>
+      <p>
+        Produtos, preços e condições fictícios. Este exemplo não tem validade
+        comercial.
+      </p>
+      <div class="grid">
+        <section>
+          <h2>Itens</h2>
+          <div id="itens"></div>
+          <label
+            >Entrega<select id="entrega">
+              <option value="0">Retirada sem custo</option>
+              <option value="3500">Envio de exemplo · R$ 35,00</option>
+            </select></label
+          >
+        </section>
+        <article aria-live="polite">
+          <h2>Resumo da proposta</h2>
+          <div id="linhas"></div>
+          <div class="line">Entrega <span id="frete"></span></div>
+          <div class="line total">Total <strong id="total"></strong></div>
+          <p id="aviso"></p>
+          <button id="pdf">Imprimir ou salvar em PDF</button
+          ><button id="reset">Recomeçar</button>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <span>Simulação local · Nenhum pedido será enviado</span
+      ><a href="https://waguri.dev/">Desenvolvido por waguri.dev</a>
+    </footer>
+  </body>
+</html>
