@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>HCLEAN · Matheus Mariath</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="tour.js"></script>
+  <body>
+    <header>
+      <a href="https://github.com/mariathdev">Matheus Mariath</a
+      ><a href="https://github.com/mariathdev/HClean-Portfolio"
+        >Ver no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <section>
+        <div>
+          <small>Catálogo industrial</small>
+          <h1>HCLEAN</h1>
+          <p>
+            Criei o site para ajudar equipes de compras a encontrar equipamentos
+            de proteção ambiental. O pedido de cotação acompanha a escolha do
+            produto ao longo do catálogo.
+          </p>
+          <nav aria-label="Telas">
+            <button aria-pressed="true">Início</button
+            ><button aria-pressed="false">Catálogo</button
+            ><button aria-pressed="false">Produto</button
+            ><button aria-pressed="false">Cotação</button
+            ><button aria-pressed="false">No celular</button>
+          </nav>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Anterior">←</button
+          ><output>01 / 05</output
+          ><button id="next" aria-label="Próxima">→</button>
+        </div>
+      </section>
+      <article aria-live="polite">
+        <figure>
+          <a
+            href="telas/1.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Início"
+            ><img src="telas/1.webp" alt="HCLEAN · Início"
+          /></a>
+          <figcaption>
+            A página inicial oferece dois caminhos para quem compra equipamentos
+            ambientais. Consultar o catálogo ou conversar com um especialista.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/2.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Catálogo"
+            ><img src="telas/2.webp" alt="HCLEAN · Catálogo"
+          /></a>
+          <figcaption>
+            Separei os produtos por aplicação, como contenção ou absorção. A
+            busca pode começar pelo problema que a equipe precisa resolver.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/3.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Produto"
+            ><img src="telas/3.webp" alt="HCLEAN · Produto"
+          /></a>
+          <figcaption>
+            A ficha da Linha Branca mostra o material de perto e explica a
+            aplicação dos absorventes para hidrocarbonetos.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/4.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Cotação"
+            ><img src="telas/4.webp" alt="HCLEAN · Cotação"
+          /></a>
+          <figcaption>
+            O produto selecionado já aparece no pedido de orçamento. Quem
+            precisa de mais itens pode incluí-los no mesmo pedido.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/5.webp"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar No celular"
+            ><img src="telas/5.webp" alt="HCLEAN · No celular"
+          /></a>
+          <figcaption>
+            O atalho para orçamento permanece no topo, mesmo com a navegação
+            recolhida.
+          </figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer>
+      Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a>
+    </footer>
+  </body>
+</html>
