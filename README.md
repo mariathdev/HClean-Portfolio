@@ -1,6 +1,6 @@
 <h1 align="center">HCLEAN</h1>
 <p align="center"><strong>Da escolha do equipamento ao orçamento.</strong></p>
-<p align="center"><a href="https://hclean.waguri.dev/">Percorrer o site</a> · <a href="https://hclean.waguri.dev/proposta">Simular proposta</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://hclean.waguri.dev/">Abrir demonstração</a> · <a href="https://hclean.waguri.dev/proposta">Simular proposta</a> · <a href="https://hcleanoil.com.br/">Site oficial ↗</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
 [![Página inicial de HCLEAN](telas/1.webp)](https://hclean.waguri.dev/)
 
@@ -30,8 +30,10 @@ O [cálculo](proposta.js) usa centavos inteiros. O botão de impressão abre o d
 
 ## Como explorar
 
-Abra o [tour](https://hclean.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+[Abra a demonstração interativa](https://hclean.waguri.dev/). Escolha um absorvente no catálogo, abra a ficha e teste o pedido de orçamento. No simulador, altere as quantidades para ver o total e imprima a proposta.
 
-Esta edição de portfólio contém o simulador, o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
+Use dados fictícios. Os formulários funcionam em modo de demonstração, sem encaminhar informações ao cliente.
+
+O arquivo `index.html` abre a galeria local. Clique em uma captura para entrar na página correspondente da demonstração online.
 
 <p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
